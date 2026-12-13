@@ -4,7 +4,7 @@ Sites vitrines de démonstration par Pierre Buirette ([nyxover.ovh](https://nyxo
 
 ## Démos
 
-- **Artisan** — « Atelier Vasseur », menuiserie fictive : services avec prix d'appel, réalisations filtrables, estimateur de devis interactif, avis, FAQ, contact. Ouvrir `artisan/index.html`.
+- **Artisan** — « Atelier Rabot & Fils », menuiserie fictive : services avec prix d'appel, réalisations filtrables, estimateur de devis interactif, avis, FAQ, contact. Ouvrir `artisan/index.html`.
 - **Commerce** — « Le Fournil d'Or », boulangerie fictive : carte filtrable avec prix, spécialités, formules, horaires avec statut d'ouverture, commande click & collect. Ouvrir `commerce/index.html`.
 
 Chaque démo est un fichier HTML autonome (assets intégrés), ouvrable directement dans un navigateur ou déployable sur n'importe quel hébergement statique.
